@@ -73,7 +73,7 @@
     return sec('audience', b.bg, 'aud', '<div class="wrap">' + h2(b.title) +
       '<div class="aud-grid">' + b.items.map(function (it, i) {
         return '<article class="aud-item rv' + (i % 2 ? ' up' : '') + '">' +
-          '<div class="aud-pic"><span class="num">0' + (i + 1) + '</span><span class="circle">' + img(it.img, 'aud-img') + '</span></div>' +
+          '<div class="aud-pic"><span class="num">0' + (i + 1) + '</span><span class="circle' + (it.icon ? ' has-ic' : '') + '">' + (it.icon ? icon(it.icon, 'aud-ic') : img(it.img, 'aud-img')) + '</span></div>' +
           '<h3>' + it.title + '</h3><p>' + it.text + '</p>' +
           '<h4>Результат</h4><p class="res">' + it.result + '</p></article>';
       }).join('') + '</div></div>');
@@ -114,6 +114,24 @@
         return '<button type="button" class="zoom rev-item' + (i >= b.visible ? ' extra' : '') + '" aria-label="Открыть отзыв крупно">' + img(it) + '</button>';
       }).join('') + '</div>' +
       '<button type="button" class="more-btn">' + b.more + '</button></div>');
+  };
+
+  R.why = function (b, key) {
+    return sec(key, b.bg, 'why', '<div class="wrap">' + h2(b.title) + '<p class="why-lead rv">' + b.lead + '</p>' +
+      '<ul class="why-points">' + b.points.map(function (p) {
+        return '<li class="why-point rv"><span class="ic-circle">' + icon(p.icon) + '</span><p>' + p.text + '</p></li>';
+      }).join('') + '</ul>' +
+      '<div class="word rv" aria-label="' + b.word.parts.join(' + ') + ' = ' + b.word.result + '">' +
+      b.word.parts.map(function (p, i) { return (i ? '<span class="word-plus" aria-hidden="true">+</span>' : '') + '<span class="word-chip" style="--i:' + i + '">' + p + '</span>'; }).join('') +
+      '<span class="word-end"><span class="word-eq" aria-hidden="true">=</span><span class="word-res">' + b.word.result + '</span></span></div>' +
+      '<p class="why-end rv">' + b.end + '</p></div>');
+  };
+
+  R.timeline = function (b, key) {
+    return sec(key, b.bg, 'tl', '<div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
+      '<ol class="tl-list">' + b.items.map(function (it, i) {
+        return '<li class="tl-item rv"><span class="tl-ic">' + icon(it.icon) + '</span><h3>' + it.when + '</h3><p>' + it.text + '</p></li>';
+      }).join('') + '</ol>' + (b.button ? '<div class="mid-cta">' + btn(b.button) + '</div>' : '') + '</div>');
   };
 
   R.author = function (a) {
@@ -189,7 +207,7 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     all('.rv').forEach(function (el) { rio.observe(el); });
   }
-  all('.aud-grid, .fmt-grid, .gal-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
+  all('.aud-grid, .why-points, .tl-list, .fmt-grid, .gal-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
     var k = 0;
     [].forEach.call(g.children, function (c) { if (c.classList.contains('rv') && !c.classList.contains('mods-line')) { c.style.setProperty('--d', (k % 4) * 80 + 'ms'); k++; } });
   });
