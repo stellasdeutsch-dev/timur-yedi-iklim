@@ -127,6 +127,14 @@
       '<p class="why-end rv">' + b.end + '</p></div>');
   };
 
+  R.platform = function (b, key) {
+    return sec(key, b.bg, 'plat', '<div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
+      '<div class="plat-grid">' + b.items.map(function (it) {
+        return '<figure class="plat-item rv' + (it.big ? ' big' : '') + '"><button class="zoom" type="button" aria-label="Открыть крупно: ' + it.title + '">' + img(it, 'plat-img') + '</button>' +
+          '<figcaption><b>' + it.title + '</b><small>' + it.sub + '</small></figcaption></figure>';
+      }).join('') + '</div><p class="plat-note rv">' + b.note + '</p>' + (b.button ? '<div class="mid-cta">' + btn(b.button) + '</div>' : '') + '</div>');
+  };
+
   R.timeline = function (b, key) {
     return sec(key, b.bg, 'tl', '<div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
       '<ol class="tl-list">' + b.items.map(function (it, i) {
@@ -207,7 +215,7 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     all('.rv').forEach(function (el) { rio.observe(el); });
   }
-  all('.aud-grid, .why-points, .tl-list, .fmt-grid, .gal-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
+  all('.aud-grid, .plat-grid, .why-points, .tl-list, .fmt-grid, .gal-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
     var k = 0;
     [].forEach.call(g.children, function (c) { if (c.classList.contains('rv') && !c.classList.contains('mods-line')) { c.style.setProperty('--d', (k % 4) * 80 + 'ms'); k++; } });
   });

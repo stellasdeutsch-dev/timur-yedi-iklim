@@ -9,7 +9,7 @@ window.SITE = {
     inst2: 'https://www.instagram.com/tima.turkish/'
   },
   brand: { a: 'ALTERNA', b: 'TURKISH', icon: 'bubble' },
-  pages: ['hero', 'problem', 'why', 'program', 'gallery', 'steps', 'audience', 'about', 'timeline', 'price', 'faq', 'end', 'footer'],
+  pages: ['hero', 'problem', 'why', 'platform', 'program', 'gallery', 'steps', 'audience', 'about', 'timeline', 'price', 'faq', 'end', 'footer'],
   blocks: {
     hero: {
       type: 'hero',
@@ -74,6 +74,23 @@ window.SITE = {
         { img: { m: 'aud_laptop', alt: 'Ноутбук' }, title: 'Тем, кто начинает с нуля', text: 'Первый урок про алфавит и первые восемь слов. Объяснения на русском.', result: 'Начинаешь со Стамбула, уровень A1.' },
         { icon: 'signal', title: 'Тем, кто застрял на A2', text: 'Приложения пройдены, а дальше прогресса нет.', result: 'Маршрут от Измира до Самсуна выводит на B1 и дальше.' }
       ]
+    },
+
+    platform: {
+      type: 'platform', bg: 'white',
+      title: 'Вот как выглядит Alterna изнутри',
+      subtitle: 'Платформа в Notion: открывается на телефоне и ноутбуке, всё разложено по разделам',
+      items: [
+        { m: 'plat_mac', alt: 'Alterna на ноутбуке: страница A0-A1-A2 с навигацией и подборкой ресурсов', big: true, title: 'На ноутбуке', sub: 'Навигация и подборки ресурсов: Ютуб, мультфильмы, книги, подкасты, приложения' },
+        { m: 'plat_start', alt: 'Alterna на телефоне: страница Начни здесь и дорожная карта A0-A1-A2', title: 'Начни здесь и дорожная карта', sub: 'Первые шаги и дорожная карта A0-A1-A2' },
+        { m: 'plat_home', alt: 'Alterna на телефоне: главная страница A0-A1-A2 и гайд по слушанию', title: 'Главная страница', sub: 'Дорожная карта, грамматика, слова, новая лексика, лексика' },
+        { m: 'plat_grammar', alt: 'Alterna на телефоне: грамматика, алфавит, существительное и падежи', title: 'Грамматика', sub: 'Алфавит, существительное, падежи' },
+        { m: 'plat_words', alt: 'Alterna на телефоне: слова по темам, еда, ресторан, семья', title: 'Слова по темам', sub: 'Еда, ресторан, семья' },
+        { m: 'plat_vocab', alt: 'Alterna на телефоне: новая лексика, в аптеке, звонок в скорую, запись к врачу', title: 'Новая лексика', sub: 'В аптеке, звонок в скорую, запись к врачу' },
+        { m: 'plat_skills', alt: 'Alterna на телефоне: гайды по чтению и письму', title: 'Чтение и письмо', sub: 'Гайды по навыкам' }
+      ],
+      note: 'Нажми на картинку, чтобы открыть её крупно',
+      button: { text: 'Получить доступ', href: 'BUY', icon: 'cart' }
     },
 
     program: {

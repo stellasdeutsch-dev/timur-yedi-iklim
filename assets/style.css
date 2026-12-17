@@ -836,3 +836,20 @@ html:has(.lb[open]) { overflow: hidden; }
 .aud-grid { gap: 90px 34px; }
 .aud-grid .aud-item.up { margin-top: 0; }
 @media (max-width: 760px) { .aud-grid { gap: 58px 14px; } }
+
+/* ---------- блок: платформа изнутри (макеты целиком, без обрезки) ---------- */
+.plat { padding: 70px 0 80px; }
+.plat .sub { text-align: center; }
+.plat-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px 26px; margin-top: 36px; align-items: start; }
+.plat-item { margin: 0; text-align: center; transition: transform .3s var(--ease); }
+.plat-item.big { grid-column: 1 / -1; max-width: 640px; margin: 0 auto; width: 100%; }
+.plat-item:hover { transform: translateY(-4px); }
+.plat-item .zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; border-radius: 14px; }
+.plat-img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 10px 26px rgba(22, 64, 95, .16); transition: box-shadow .3s var(--ease); }
+.plat-item:hover .plat-img { box-shadow: 0 16px 32px rgba(22, 64, 95, .26); }
+.plat-item figcaption { display: flex; flex-direction: column; gap: 2px; padding: 10px 6px 0; }
+.plat-item figcaption b { font: 600 15px/1.3 var(--f-body); color: var(--ink); }
+.plat-item figcaption small { font-size: 12.5px; line-height: 1.35; color: var(--muted); }
+.plat-note { margin: 26px 0 0; text-align: center; font-size: 13px; color: var(--muted); }
+@media (max-width: 760px) { .plat { padding: 52px 0 60px; } .plat-grid { grid-template-columns: 1fr; gap: 24px; } .plat-item.big { max-width: none; } }
+@media (prefers-reduced-motion: reduce) { .plat-item:hover { transform: none; } }
