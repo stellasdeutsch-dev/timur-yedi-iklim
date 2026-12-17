@@ -1,9 +1,9 @@
 /* Все тексты, ссылки и картинки страницы. Размеры картинок подставляет app.js из media.js.
-   ВРЕМЕННО: buy и book ведут в Telegram-канал Тимура. Ссылку на оплату и ссылку на PDF книги заменить здесь. */
+   book ведёт на PDF книги в Google Drive. ВРЕМЕННО: buy ведёт в Telegram-канал Тимура, ссылку на оплату заменить здесь. */
 window.SITE = {
   links: {
     buy: 'https://t.me/timur_turkish',
-    book: 'https://t.me/timur_turkish',
+    book: 'https://drive.google.com/file/d/1OGj-WS1VEP-_9erluPiK4DPnBrPxVvc9/view',
     telegram: 'https://t.me/timur_turkish',
     inst1: 'https://www.instagram.com/timur.turkish/',
     inst2: 'https://www.instagram.com/tima.turkish/'
