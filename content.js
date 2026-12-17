@@ -1,8 +1,8 @@
 /* Все тексты, ссылки и картинки страницы. Размеры картинок подставляет app.js из media.js.
-   book ведёт на PDF книги в Google Drive. ВРЕМЕННО: buy ведёт в Telegram-канал Тимура, ссылку на оплату заменить здесь. */
+   book ведёт на PDF книги в Google Drive, buy на оплату в LavaTop. */
 window.SITE = {
   links: {
-    buy: 'https://t.me/timur_turkish',
+    buy: 'https://app.lava.top/products/2cdbb9f8-e65b-443e-8d2c-4fea4c121e41',
     book: 'https://drive.google.com/file/d/1OGj-WS1VEP-_9erluPiK4DPnBrPxVvc9/view',
     telegram: 'https://t.me/timur_turkish',
     inst1: 'https://www.instagram.com/timur.turkish/',
