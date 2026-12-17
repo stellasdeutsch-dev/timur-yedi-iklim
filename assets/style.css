@@ -644,15 +644,6 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brown); outline
 .lb-x .ic { width: 22px; height: 22px; }
 html:has(.lb[open]) { overflow: hidden; }
 
-/* панель покупки */
-.bar { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; padding: 10px 14px calc(12px + env(safe-area-inset-bottom)); background: #f2f8fd; border-top: 1px solid #aacce5; box-shadow: 0 -8px 24px rgba(50, 85, 110,.16); transform: translateY(110%); transition: transform .35s var(--ease); }
-.bar.on { transform: none; }
-.bar-in { max-width: var(--w); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.bar-t { display: flex; flex-direction: column; min-width: 0; }
-.bar-t b { font: 600 16px/1.2 var(--f-head); text-transform: uppercase; color: #555; }
-.bar-t small { font-size: 12px; color: #46708e; }
-.bar .btn { min-height: 48px; padding: 0 18px; gap: 10px; letter-spacing: 1px; font-size: 12px; }
-.bar .btn-ic { width: 20px; height: 20px; }
 
 /* планшет */
 @media (max-width: 1100px) {
@@ -718,12 +709,10 @@ html:has(.lb[open]) { overflow: hidden; }
   .faq-list { width: 100%; }
   .faq-pic { width: 180px; }
 
-  body.has-bar .foot { padding-bottom: 96px; }
 }
 @media (max-width: 360px) {
   .logo-tab { min-width: 0; padding: 0 8px; }
   .logo { font-size: 13px; }
-  .bar-t b { font-size: 13px; }
 }
 
 /* телефон: короче страница, те же блоки */

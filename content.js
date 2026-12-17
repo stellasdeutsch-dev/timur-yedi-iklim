@@ -173,6 +173,5 @@ window.SITE = {
     pencil: { m: 'deco_pencil', alt: '' },
     paperball: { m: 'deco_paperball', alt: '' },
     eraser: { m: 'deco_eraser', alt: '' }
-  },
-  bar: { text: 'Alterna A1-C1', price: 'Доступ навсегда', button: 'Получить доступ' }
+  }
 };

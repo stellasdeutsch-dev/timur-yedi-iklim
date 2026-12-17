@@ -174,8 +174,6 @@
 
   /* ---------- render ---------- */
   root.innerHTML = S.pages.map(function (key) { var b = S.blocks[key]; return R[b.type](b, key); }).join('') +
-    '<div class="bar" inert><div class="bar-in"><span class="bar-t"><b>' + S.bar.text + '</b><small>' + S.bar.price + '</small></span>' +
-    '<a class="btn"' + attrs('BUY') + '>' + icon('cart', 'btn-ic') + '<span>' + S.bar.button + '</span></a></div></div>' +
     '<dialog class="lb" aria-label="Картинка крупно"><button type="button" class="lb-x" aria-label="Закрыть">' + icon('close') + '</button><img alt=""></dialog>';
 
   /* ---------- behaviour ---------- */
@@ -272,20 +270,6 @@
   // ещё отзывы
   var more = document.querySelector('.more-btn');
   if (more) more.addEventListener('click', function () { document.querySelector('.rev-cols').classList.add('open'); more.hidden = true; });
-
-  // панель покупки: после первого экрана и пока не виден финальный блок
-  var bar = document.querySelector('.bar');
-  if (io) {
-    var past = false, end = false;
-    function upd() { var on = past && !end; bar.classList.toggle('on', on); bar.inert = !on; document.body.classList.toggle('has-bar', on); }
-    new IntersectionObserver(function (es) { past = !es[0].isIntersecting && es[0].boundingClientRect.top < 0; upd(); }).observe(document.querySelector('.hero-ctas'));
-    var seen = new Set();
-    var eio = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { e.isIntersecting ? seen.add(e.target) : seen.delete(e.target); });
-      end = seen.size > 0; upd();
-    });
-    all('#buy, .foot').forEach(function (el) { eio.observe(el); });
-  }
 
   if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 })();
