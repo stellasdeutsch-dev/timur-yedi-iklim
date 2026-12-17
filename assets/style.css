@@ -859,3 +859,8 @@ html:has(.lb[open]) { overflow: hidden; }
 .pain-meme-img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 8px 20px rgba(22, 64, 95, .14); transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .pain-item:hover .pain-meme-img { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(22, 64, 95, .22); }
 @media (prefers-reduced-motion: reduce) { .pain-item:hover .pain-meme-img { transform: none; } }
+
+/* эмодзи в заголовке карточки боли: по вертикальному центру строки, перенос текста не ломается */
+.pain-item .bubble { display: inline-flex; align-items: center; gap: 12px; }
+.pain-e { flex: none; font-size: 24px; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.pain-q { min-width: 0; }

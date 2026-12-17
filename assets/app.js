@@ -57,7 +57,7 @@
     return sec('problem', b.bg, 'pain', '<div class="paws" aria-hidden="true"></div><div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
       '<div class="pain-grid' + (b.photo ? '' : ' solo') + '">' + img(b.photo, 'pain-photo rv') + '<ul class="pain-list">' +
       b.items.map(function (it) {
-        return '<li class="pain-item rv">' + (it.img ? '<button class="zoom pain-meme" type="button" aria-label="Открыть мем крупно">' + img(it.img, 'pain-meme-img') + '</button>' : '') + '<p class="bubble">“' + it.q + '”</p><p class="pain-a">' + icon('arrow') + '<span>' + it.a + '</span></p></li>';
+        return '<li class="pain-item rv">' + (it.img ? '<button class="zoom pain-meme" type="button" aria-label="Открыть мем крупно">' + img(it.img, 'pain-meme-img') + '</button>' : '') + '<p class="bubble">' + (it.e ? '<span class="pain-e" aria-hidden="true">' + it.e + '</span>' : '') + '<span class="pain-q">“' + it.q + '”</span></p><p class="pain-a">' + icon('arrow') + '<span>' + it.a + '</span></p></li>';
       }).join('') + '</ul></div></div>');
   };
 
