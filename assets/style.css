@@ -621,7 +621,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brown); outline
 .tcard.dark { margin-top: 0; }
 .tcard { margin-top: 0; }
 .tcard h3 { letter-spacing: 1.5px; }
-.pay-h { margin: 64px 0 22px; text-align: center; font: 500 22px/1.25 var(--f-head); text-transform: uppercase; color: #575757; }
+.pay-h { margin: 64px 0 22px; text-align: center; font: 500 22px/1.25 var(--f-head); color: #575757; }
 .pay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .pay { padding: 20px 18px 22px; border-radius: 8px; background: #f2f8fd; border: 1px solid #afd0e8; transition: transform .3s var(--ease), box-shadow .3s var(--ease); }
 .pay:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(104, 152, 186,.2); }
