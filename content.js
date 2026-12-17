@@ -20,7 +20,7 @@ window.SITE = {
       button: { text: 'Получить доступ', href: 'BUY', icon: 'cart' },
       button2: { text: 'Что внутри', href: '#inside' },
       bg: { m: 'hero_bg', alt: '' },
-      person: { m: 'phone_main', alt: 'Маршрут по городам Турции в Alterna на телефоне' },
+      person: { m: 'nt_phone_home', alt: 'Главная страница A0-A1-A2 Alterna в Notion на телефоне' },
       left: { m: 'flank_books', alt: 'Стопка книг с наушниками' },
       right: { m: 'flank_globe', alt: 'Глобус на деревянной подставке' }
     },
@@ -112,11 +112,11 @@ window.SITE = {
     gallery: {
       type: 'gallery', bg: 'cream',
       title: 'Как это выглядит',
-      subtitle: 'Макет платформы Alterna: маршрут, фразы и паспорт прогресса',
+      subtitle: 'Страницы платформы Alterna в Notion: главная, старт и дорожная карта',
       items: [
-        { m: 'route', alt: 'Карта Турции с маршрутом из пяти городов и карточка Стамбула', tag: 'Маршрут', title: 'Пять городов Турции', sub: 'Стамбул, Измир, Анталья, Анкара, Самсун' },
-        { m: 'phrases', alt: 'Карточки с живыми турецкими фразами по ситуациям', big: true, tag: 'Фразы', title: 'Фразы из жизни по ситуациям', sub: 'Кафе, транспорт, жильё, врач, документы' },
-        { m: 'passport', alt: 'Паспорт прогресса с бейджами', big: true, tag: 'Скоро', title: 'Паспорт прогресса', sub: 'Бейджи вместо оценок' }
+        { m: 'ns_home', alt: 'Главная страница A0-A1-A2 Alterna в Notion: навигация и подборка ресурсов', tag: 'Главная', title: 'Главная страница', sub: 'Навигация и подборка ресурсов' },
+        { m: 'ns_start', alt: 'Страница Начни здесь в Notion: первые шаги по платформе', tag: 'Старт', title: 'Начни здесь', sub: 'Первые шаги по платформе' },
+        { m: 'ns_road', alt: 'Дорожная карта A0-A1-A2 в Notion: уровни, сроки и модули', tag: 'Маршрут', title: 'Дорожная карта', sub: 'Уровни, сроки и модули' }
       ]
     },
 
@@ -145,7 +145,8 @@ window.SITE = {
         { icon: 'eye', text: 'Что внутри', href: '#inside' },
         { icon: 'wallet', text: 'Цена и оплата', href: '#levels' }
       ],
-      img: { m: 'route', alt: 'Карта Турции с маршрутом из пяти городов и карточка Стамбула' },
+      img: { m: 'nt_macbook', alt: 'MacBook с главной страницей A0-A1-A2 Alterna в Notion' },
+      img2: { m: 'nt_phone_start', alt: 'Страница Начни здесь в Alterna на телефоне' },
       name: 'ALTERNA', badge: 'A1 → C1', badge2: 'Платформа в Notion'
     },
 
@@ -213,7 +214,7 @@ window.SITE = {
         { icon: 'devices', text: 'Сделано для телефона' }
       ],
       button: { text: 'Получить доступ', href: 'BUY', tag: 'Доступ навсегда', icon: 'cart' },
-      photo: { m: 'city', alt: 'Карточка Стамбула: точка старта маршрута', card: true }
+      photo: { m: 'nt_phone_road', alt: 'Дорожная карта A0-A1-A2 в Alterna на телефоне', device: true }
     },
 
     footer: { type: 'footer', text: '© 2026 Alterna Turkish', sub: 'Гайды по турецкому 🇹🇷', links: [{ text: '@timur.turkish', href: 'INST1' }, { text: '@tima.turkish', href: 'INST2' }, { text: 'Telegram', href: 'TG' }] }

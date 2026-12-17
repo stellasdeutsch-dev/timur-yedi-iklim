@@ -102,7 +102,7 @@
         } else {
           media = '<button class="zoom" type="button" aria-label="Открыть крупно: ' + it.title + '">' + img(it, 'gal-img') + '</button>';
         }
-        return '<figure class="card rv' + (i === 0 || it.big ? ' big' : '') + (it.tall ? ' tall' : '') + (it.cut ? ' cut' : '') + '"><span class="ribbon">' + it.tag + '</span>' +
+        return '<figure class="card rv' + (it.big ? ' big' : '') + (it.tall ? ' tall' : '') + (it.cut ? ' cut' : '') + '"><span class="ribbon">' + it.tag + '</span>' +
           '<div class="card-media" style="--ar:' + sz[0] + '/' + sz[1] + '">' + media + '</div><figcaption><b>' + it.title + '</b><small>' + it.sub + '</small></figcaption></figure>';
       }).join('') + '</div></div>');
   };
@@ -188,7 +188,7 @@
       '<div class="cta-l"><h2 class="cta-h rv">' + c.title + '</h2><p class="cta-p rv">' + c.text + '</p>' +
         '<ul class="cta-chips">' + c.chips.map(function (ch) { return '<li class="chip rv">' + icon(ch.icon, 'chip-ic') + '<span>' + ch.text + '</span></li>'; }).join('') + '</ul>' +
         btn(c.button) + '</div>' +
-      '<div class="cta-r rv"><span class="cta-circle"></span>' + img(c.photo, 'cta-photo' + (c.photo && c.photo.card ? ' is-card' : '')) + deco('pencil', 'd-cta') + '</div></div>');
+      '<div class="cta-r rv"><span class="cta-circle"></span>' + img(c.photo, 'cta-photo' + (c.photo && c.photo.card ? ' is-card' : '') + (c.photo && c.photo.device ? ' is-device' : '')) + deco('pencil', 'd-cta') + '</div></div>');
   };
 
   R.footer = function (b) {

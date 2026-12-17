@@ -864,3 +864,8 @@ html:has(.lb[open]) { overflow: hidden; }
 .pain-item .bubble { display: inline-flex; align-items: center; gap: 12px; }
 .pain-e { flex: none; font-size: 24px; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
 .pain-q { min-width: 0; }
+
+/* телефон с экраном Notion вместо фото */
+.cta-photo.is-device { top: 4px; width: 188px; aspect-ratio: auto; height: auto; object-fit: contain; border-radius: 0; box-shadow: none; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, .22)); }
+@media (max-width: 760px) { .cta-photo.is-device { width: 176px; } }
+.dev-phone, .dev-mac { height: auto; }
